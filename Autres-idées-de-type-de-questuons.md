@@ -1,94 +1,108 @@
-# Types de questions — Catalogue (plugins)
+# 🎲 Types de questions expérimentales et ludiques
 
-Cette page liste les **types de questions possibles** dans Quiz-Engine.  
-Chaque type correspond à **un plugin** ou à une **variante de plugin**.
+Cette page liste des **types de questions atypiques**, parfois surprenantes,
+mais **totalement compatibles avec l’architecture du moteur**.
 
-Le moteur :
-- ne connaît pas ces types
-- ne connaît pas le scoring
-- orchestre uniquement les phases
-
-Le **scoring est configurable question par question**, sauf mention contraire.
-
----
-
-## Tableau des types de questions
-
-| Type de question | Interaction joueur | Scoring possible | Scoring obligatoire | Particularités / modes |
-|------------------|-------------------|------------------|---------------------|------------------------|
-| **Oui / Non** | Choix binaire | Oui / Non | Non | Cas simple de QCM |
-| **QCM – choix unique** | 1 réponse | Oui / Non | Non | Une ou plusieurs réponses justes |
-| **QCM – 1 choix joueur, plusieurs bonnes** | 1 réponse | Oui / Non | Non | Pièges, subtilités |
-| **QCM – multi réponses (all or nothing)** | Plusieurs réponses | Oui / Non | Non | Mode examen |
-| **QCM – multi réponses (partiel / pénalités)** | Plusieurs réponses | Oui / Non | Non | Stratégie, risque |
-| **Slider continu** | Curseur libre | Oui / Non | Non | Estimation, intuition |
-| **Slider discret** | Valeurs fixes | Oui / Non | Non | Échelles, ressenti |
-| **Texte libre** | Texte court | Non | Oui (non scoré) | Réflexion, discussion |
-| **Slide / Information** | Aucune | Non | Oui (non scoré) | Cours, narration |
-| **Classement / Ordonnancement** | Réorganisation | Oui / Non | Non | Chronologie, logique |
-| **Association / Matching** | Associer des paires | Oui / Non | Non | Apprentissage |
-| **Vote / Sondage** | Choix libre | Non | Oui (non scoré) | Décision collective |
-| **Nuage de mots** | Mot / phrase | Non | Oui (non scoré) | Brainstorming |
-| **Estimation numérique** | Nombre | Oui / Non | Non | “Au plus proche” |
-| **Les moutons** 🐑 | Vote | Oui / Non | Non | Majorité / minorité |
-| **Le plus proche mais pas trop** 🎯 | Slider | Oui | Non | Sans dépasser la cible |
-| **Chaos total – humain** 🐒 | QCM / Slider | Oui / Non | Non | Choix visibles en live, réponses modifiables |
-| **Chaos total – avec robots** 🤖 | QCM / Slider | Oui / Non | Non | Joueurs artificiels (aléatoire, pro/anti distribution) |
-| **Créatif à deux phases (type Dixit)** 🎴 | Texte + vote | Non / Symbolique | Non | 2 phases internes au plugin |
+Ces questions :
+- ne sont PAS obligatoires
+- ne sont PAS toutes prévues pour V1
+- servent à explorer le potentiel ludique du moteur
+- sont idéales pour animations, camps, veillées, moments fun
 
 ---
 
-## Principes structurants
+## Tableau des questions “bizarres”
 
-- Le **scoring n’est jamais global**
-- Chaque question décide :
-  - si elle est scorée
-  - comment elle est scorée
-  - si le score est visible ou non
-- Une question peut être :
-  - interactive mais non scorée
-  - créative
-  - purement informative
-  - volontairement chaotique 😄
+| Type de question | Interaction joueur | Scoring possible | Scoring obligatoire | Particularités |
+|------------------|-------------------|------------------|---------------------|----------------|
+| **Les moutons 🐑** | Vote / QCM | Oui / Non | Non | Score basé sur majorité ou minorité |
+| **Le plus proche mais pas trop 🎯** | Slider | Oui / Non | Non | Le plus proche sans dépasser |
+| **Chaos total — humain 🐒** | QCM ou Slider (live) | Oui / Non | Non | Les joueurs voient les choix en temps réel et peuvent changer |
+| **Chaos total — avec robots 🤖** | QCM ou Slider (live) | Oui / Non | Non | Ajout de joueurs artificiels (aléatoires, biaisés, trolls) |
+| **Le plus lent gagne 🐌** | Chronométré | Oui | Non | Répondre le plus tard possible sans dépasser le chrono aléatoire |
+| **Dixit-like 🎴 (2 phases)** | Texte + Vote | Oui / Non | Non | Créativité + vote collectif |
 
 ---
 
-## Exemples d’enchaînements possibles
+## Détails de certains types clés
 
-### Exemple 1 — Mode cours + quiz
-- Slide explicative (non scorée)
-- QCM simple de compréhension (scoring désactivé)
-- Slider “à ton avis ?” (non scoré)
-- QCM multi réponses avec score activé (évaluation finale)
-
-➡️ Un seul quiz, plusieurs intentions pédagogiques.
-
----
-
-### Exemple 2 — Animation fun de groupe
-- Vote “les moutons”
-- Chaos total avec visualisation live
-- Slider “le plus proche sans dépasser”
-- Classement final (optionnel)
-
-➡️ Fun, dynamique, discussion garantie.
+### 🐑 Les moutons
+- Les joueurs répondent à une question sans “bonne réponse”
+- Le score dépend :
+  - soit d’être dans la majorité
+  - soit d’être seul / minoritaire
+- Très efficace pour lancer une discussion ou briser la glace
 
 ---
 
-### Exemple 3 — Créativité et discussion
-- Slide image
-- Question créative (1 à 5 mots)
-- Vote sur les propositions
-- Pas de score, mais échange collectif
-
-➡️ Inspiré de Dixit, parfait pour veillée ou temps calme.
+### 🎯 Le plus proche mais pas trop
+- Variante de slider
+- Une valeur cible existe
+- Le joueur le plus proche **sans dépasser** gagne
+- Intuitif, accessible, fonctionne avec tous les publics
 
 ---
 
-## Note importante
+### 🐒 Chaos total (humain)
+- Les joueurs voient les réponses des autres en direct
+- Ils peuvent modifier leur réponse
+- Effets fréquents :
+  - mimétisme
+  - retournements collectifs
+  - panique joyeuse 😄
 
-Cette page est **descriptive**, pas contractuelle.  
-Elle n’impose **aucune implémentation**.
+---
 
-> Si une idée peut être décrite ici sans casser l’architecture,
-> alors l’architecture est saine.
+### 🤖 Chaos total (avec robots)
+- Ajout de joueurs artificiels invisibles
+- Stratégies possibles :
+  - réponses aléatoires
+  - biais vers la bonne réponse
+  - anti-distribution (troll assumé)
+- Excellent pour observer les biais humains
+
+---
+
+### 🐌 Le plus lent gagne
+- Question chronométrée
+- Le joueur doit répondre **le plus tard possible**
+- Sans dépasser la limite de temps
+- Contre-intuitif et très drôle en groupe
+
+---
+
+### 🎴 Dixit-like (question en deux phases)
+**Phase 1**
+- Une image ou un texte est affiché
+- Les joueurs proposent 1 à 5 mots
+
+**Phase 2**
+- Les propositions sont affichées anonymement
+- Les joueurs votent
+
+- Le scoring est optionnel
+- Très créatif, favorise l’échange et l’imaginaire
+
+---
+
+## Pourquoi ces questions sont importantes
+
+Ces questions démontrent que :
+- le moteur supporte des règles non classiques
+- le scoring est optionnel et local à la question
+- un plugin peut gérer plusieurs phases internes
+- l’expérience prime sur la “bonne réponse”
+
+Elles servent de **stress-test ludique** pour l’architecture.
+
+---
+
+## Règle d’or
+
+> Si le moteur supporte ces questions,
+> il supportera toutes les questions sérieuses.
+
+---
+
+*Cette page est volontairement non normative.*  
+*Elle sert à inspirer, explorer et s’amuser.*

@@ -6,8 +6,8 @@ mais **totalement compatibles avec l’architecture du moteur**.
 Ces questions :
 - ne sont PAS obligatoires
 - ne sont PAS toutes prévues pour V1
-- servent à explorer le potentiel ludique du moteur
-- sont idéales pour animations, camps, veillées, moments fun
+- servent à explorer le potentiel ludique et expressif du moteur
+- sont idéales pour animations, camps, veillées, ateliers, temps collectifs
 
 ---
 
@@ -21,6 +21,8 @@ Ces questions :
 | **Chaos total — avec robots 🤖** | QCM ou Slider (live) | Oui / Non | Non | Ajout de joueurs artificiels (aléatoires, biaisés, trolls) |
 | **Le plus lent gagne 🐌** | Chronométré | Oui | Non | Répondre le plus tard possible sans dépasser le chrono aléatoire |
 | **Dixit-like 🎴 (2 phases)** | Texte + Vote | Oui / Non | Non | Créativité + vote collectif |
+| **Prise de position — ligne d’opinion 🧭** | Positionnement continu | Non (par défaut) | Non | Visualisation d’opinions, débat |
+| **Révélation progressive 🔁** | Multi-interactions | Oui / Non | Non | Question évolutive sur plusieurs étapes |
 
 ---
 
@@ -85,13 +87,47 @@ Ces questions :
 
 ---
 
+### 🧭 Prise de position — ligne d’opinion
+- Les joueurs se positionnent sur un axe entre deux pôles opposés
+- Il ne s’agit pas d’une valeur, mais d’une **opinion**
+- Le rendu peut varier :
+  - aiguille collective
+  - distribution
+  - positionnement anonyme ou visible
+- Les résultats peuvent être :
+  - affichés immédiatement
+  - révélés après le vote
+  - conservés pour alimenter un débat
+
+Ce type est particulièrement adapté aux discussions, aux débats et aux temps de réflexion collective.
+
+---
+
+### 🔁 Révélation progressive
+- La question s’étend sur **plusieurs étapes**
+- Le contexte, les informations ou les réponses possibles évoluent
+- Les joueurs peuvent :
+  - répondre à chaque étape
+  - ajuster leur réponse
+  - ou voir leurs choix se figer
+
+Ce type permet d’observer un **cheminement de pensée**, et non uniquement une réponse finale.
+Il est idéal pour :
+- pédagogie
+- esprit critique
+- tests d’hypothèses
+- animation de groupe
+
+---
+
 ## Pourquoi ces questions sont importantes
 
 Ces questions démontrent que :
 - le moteur supporte des règles non classiques
 - le scoring est optionnel et local à la question
 - un plugin peut gérer plusieurs phases internes
-- l’expérience prime sur la “bonne réponse”
+- le moment de révélation est aussi important que la réponse
+- l’expérience collective prime sur la “bonne réponse”
 
 Elles servent de **stress-test ludique** pour l’architecture.
 

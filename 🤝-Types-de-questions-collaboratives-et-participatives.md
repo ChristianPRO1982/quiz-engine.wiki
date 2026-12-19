@@ -1,5 +1,3 @@
-# 🤝 Types de questions collaboratives et de facilitation collective
- 
 Cette page présente des **types de questions expérimentales orientées vers la
 coopération, la réflexion et la prise de décision collective**.
  
